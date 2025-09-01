@@ -33,8 +33,18 @@ typedef struct fingerprint_hal {
 } fingerprint_hal_t;
 
 static const fingerprint_hal_t kModules[] = {
-        {"fortsense"},  {"fpc"},         {"fpc_fod"}, {"goodix"}, {"goodix:gf_fingerprint"},
-        {"goodix_fod"}, {"goodix_fod6"}, {"jiiov"},   {"silead"}, {"syna"},
+        {"fortsense"},
+        {"fpc"},
+        {"fpc_isee"},
+        {"fpc_msee"},
+        {"fpc_fod"},
+        {"goodix"},
+        {"goodix:gf_fingerprint"},
+        {"goodix_fod"},
+        {"goodix_fod6"},
+        {"jiiov"},
+        {"silead"},
+        {"syna"},
 };
 
 }  // namespace
